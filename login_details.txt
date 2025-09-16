@@ -1,0 +1,30 @@
+Login details for College Notes Corner:
+==============================
+
+
+Admin Login ---->
+
+username: admin
+password: adminroot
+
+
+Demo User Login ----->
+
+username:  demo user
+password:  demouser
+
+
+Teachers Login ------>
+
+username:  teachername*
+password:  teacher@123
+
+
+
+Students Login ----->
+
+username:  studentname*
+password:  student@123
+
+
+Note: *check in database for username
